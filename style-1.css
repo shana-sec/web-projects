@@ -1,0 +1,28 @@
+header{
+    background-color:#f4f7fb;
+    text-align: center;
+    padding:25px;
+    background-color:#102f5e;
+    color:white;
+    
+}
+h2,h3{
+    text-align:center;
+    color:darkblue
+}
+p{
+    font-size:20px;
+    font-weight:bold;
+}
+img{
+    width:100px;
+    display:block;
+    margin:15px auto;
+    border-radius:8px;
+}
+footer{
+    background-color:#102f5e;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
